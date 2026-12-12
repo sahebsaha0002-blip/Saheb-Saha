@@ -1,0 +1,6 @@
+{
+  "name": "Relay",
+  "description": "Real-time messaging app for instant chats, photos, videos, voice notes, and notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
